@@ -9,6 +9,7 @@
 <meta property="og:description" content="커피보다 먼저 마시는 아침 첫 잔. 1월 출시, 사전예약하면 20% 할인 링크를 보내드려요.">
 <meta property="og:image" content="hero.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&display=swap">
 <style>
 :root{--bg:#F7F5F1;--o:#EE6A1F;--od:#C9531A;--btn:#C2410C;--ink:#1F1E1C;--sub:#6E6A64;--line:#ECE7E0;--dark:#1C1B1A}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -24,19 +25,22 @@ section{margin-bottom:18px}
 .profile p{font-size:14px;color:var(--sub);margin-top:6px}
 
 .hero .photo{aspect-ratio:6/5;background:url(hero.jpg) center/cover}
-.hero .band{background:#3B3734;padding:18px 22px 20px}
-.hero .t1{color:#F7A066;font-size:13px;font-weight:600}
-.hero .t2{color:#fff;font-size:26px;font-weight:800;letter-spacing:0.01em;margin-top:4px}
+.hero .band{background:#FBF9F5;padding:18px 22px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hero .t2{font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:30px;color:#1C1B1A;letter-spacing:-0.01em;line-height:1.1}
+.hero .t1{color:#6E6A64;font-size:13.5px;font-weight:500;margin-top:6px}
+.hero .badge{flex:0 0 78px;height:78px;border-radius:50%;background:#E9762B;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.hero .badge small{font-size:11.5px;font-weight:600}
+.hero .badge b{font-size:24px;font-weight:800}
 
 .intro{text-align:center;padding:14px 8px 6px}
 .intro .k{color:var(--o);font-size:14px;font-weight:700;margin-bottom:10px}
 .intro p{font-size:17px;line-height:1.6;font-weight:500}
 
-.check{background:var(--dark);color:#fff;padding:32px 24px 30px}
+.check{background:#fff;color:var(--ink);padding:32px 24px 30px}
 .check h2{font-size:21px;font-weight:700;text-align:center;margin-bottom:22px}
 .check ul{list-style:none}
-.check li{display:flex;gap:10px;font-size:14.5px;line-height:1.5;color:#F2EFEA;margin-bottom:13px}
-.check li::before{content:"";flex:0 0 15px;height:15px;border:1.5px solid #BDB7AE;border-radius:3px;margin-top:3px}
+.check li{display:flex;gap:10px;font-size:14.5px;line-height:1.5;color:#3A3835;margin-bottom:13px}
+.check li::before{content:"";flex:0 0 15px;height:15px;border:1.5px solid var(--o);border-radius:3px;margin-top:3px;background:#FDF3EC}
 .check .end{color:var(--o);font-size:16px;font-weight:700;text-align:center;margin-top:20px}
 
 .ing{background:#fff;padding:30px 24px 26px}
@@ -110,7 +114,7 @@ footer{text-align:center;font-size:11px;color:#A8A29A;margin-top:28px;line-heigh
 <!-- 2 제품 사진 -->
 <section class="hero card">
   <div class="photo" role="img" aria-label="모닝원 제품 사진"></div>
-  <div class="band"><div class="t1">1월 출시 · 사전예약 20% 할인</div><div class="t2">MORNING ONE</div></div>
+  <div class="band"><div><div class="t2">Morning one</div><div class="t1">모닝원 · 1월 출시</div></div><div class="badge"><small>사전예약</small><b>20%</b></div></div>
 </section>
 
 <!-- 3 텍스트 -->
