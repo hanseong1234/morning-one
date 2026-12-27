@@ -100,6 +100,23 @@ section{margin-bottom:18px}
 .collab a{display:inline-block;background:#EDE6DC;border:0;border-radius:12px;padding:13px 30px;font-size:15px;font-weight:600;color:var(--ink);text-decoration:none}
 footer{text-align:center;font-size:11px;color:#A8A29A;margin-top:28px;line-height:1.7}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1180194664998906');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1180194664998906&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 <div class="wrap">
@@ -256,6 +273,7 @@ $('f').addEventListener('submit',async e=>{
     const p=new URLSearchParams({name,phone,privacy:'Y',marketing:'Y',ua:navigator.userAgent.slice(0,120),ref:document.referrer||'direct'});
     await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',body:p});
     $('f').style.display='none'; $('done').style.display='block';
+    try{ if(window.fbq) fbq('track','Lead',{content_name:'모닝원 사전예약'}); }catch(e){}
   }catch(err){
     $('btn').disabled=false; $('btn').textContent='사전예약 신청하기';
     showErr('신청이 전송되지 않았어요. 인터넷 연결을 확인하고 다시 눌러주세요.');
